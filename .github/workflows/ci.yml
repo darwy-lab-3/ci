@@ -16,4 +16,9 @@ jobs:
       - run: |
           echo "U16 event=${{ github.event_name }} actor=${{ github.actor }}"
           [ "${{ inputs.fail }}" != "true" ]
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh tests/readme_test.sh
 # mxcxll2w
