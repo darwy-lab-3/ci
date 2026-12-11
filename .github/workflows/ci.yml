@@ -16,4 +16,6 @@ jobs:
       - run: |
           echo "U16 event=${{ github.event_name }} actor=${{ github.actor }}"
           [ "${{ inputs.fail }}" != "true" ]
+      - uses: actions/checkout@v4
+      - run: sh tests/readme_last_line.sh
 # mxcxll2w
